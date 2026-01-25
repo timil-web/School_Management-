@@ -4,7 +4,7 @@ const { calculateDistance } = require('../utils/distance');
 
 class SchoolController {
   // Add new school
-  async addSchool(req, res) {
+    async addSchool(req, res) {
     try {
       // Validate input data
       const { error, value } = schoolSchema.validate(req.body);
@@ -59,8 +59,8 @@ class SchoolController {
     }
   }
 
-  // List schools sorted by proximity
-  async listSchools(req, res) {
+    // List schools sorted by proximity
+    async listSchools(req, res) {
     try {
       // Validate query parameters
       const { error, value } = listSchoolsSchema.validate({

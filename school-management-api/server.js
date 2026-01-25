@@ -8,7 +8,7 @@ const schoolController = require('./controllers/schoolController');
 const app = express();
 const PORT = process.env.PORT || 3000;
 
-const path = require('path');
+// const path = require('path');
 
 // // Set view engine to EJS
 // app.set('view engine', 'ejs');

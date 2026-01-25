@@ -27,7 +27,7 @@ const SchoolCard = ({ school, index }) => (
       </div>
       
       <div className="text-xs text-gray-500 font-mono">
-        {school.latitude.toFixed(4)}, {school.longitude.toFixed(4)}
+        {Number(school.latitude).toFixed(6)},{Number(school.longitude).toFixed(4)}
       </div>
     </div>
   </div>
